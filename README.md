@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # UniRental Mobil (Python + HTML/CSS/JS)
 
 Aplikasi kasir untuk usaha **rental mobil harian**. Dikembangkan dari proyek `dimsum_kasir`
@@ -66,3 +67,6 @@ Mobil yang sedang disewa tidak bisa disewa lagi, dihapus, atau diubah plat/statu
 | 4 | Logika saring + urut ada di handler HTTP | Dipindah ke `RentalService.daftar_mobil` / `daftar_sewa` | Handler tipis; logika bisa diuji tanpa server |
 | 5 | Filter mobil berupa deretan `if` | Dict `ATURAN_FILTER` berisi `lambda` + `**kwargs` | Menambah filter cukup satu baris |
 | 6 | Status mobil diubah langsung di banyak tempat | Hanya lewat `sewakan()` dan `kembalikan()` | Satu sumber kebenaran, status tidak bisa tidak sinkron dengan riwayat sewa |
+=======
+# petruk_uas
+>>>>>>> b98b3b4697d714eee09fa7549e7e5ce4da3ccef0
