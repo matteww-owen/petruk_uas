@@ -1,7 +1,7 @@
 <<<<<<< HEAD
 # UniRental Mobil (Python + HTML/CSS/JS)
 
-Aplikasi kasir untuk usaha **rental mobil harian**. Dikembangkan dari proyek `dimsum_kasir`
+Aplikasi kasir untuk usaha **rental mobil harian**.
 (UAS Pemrograman Terstruktur, SIF625204) dengan arsitektur yang sama, domain bisnis diganti.
 Semua logika berjalan di **Python**; tampilan memakai **HTML/CSS/JS** yang dilayani server lokal `http.server`
 (library standar, tanpa instalasi). Desain 3 kolom (sidebar, daftar mobil, panel pesanan sewa).
